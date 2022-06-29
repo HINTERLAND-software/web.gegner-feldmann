@@ -1,0 +1,52 @@
+---
+company: Gegner + Feldmann - Schadengutachten GbR
+description: Gutachter Gebäudeschäden für verschiedene Versicherungsgesellschaften in Schleswig Holstein, Mecklenburg-Vorpommern, Hamburg und Niedersachsen.
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="{{ description }}" />
+    <meta name="author" content="{{ company }}" />
+
+    <meta property="og:title" content="{{ title }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="{{ description }}" />
+
+    <title>{{ title }}</title>
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic" />
+
+    <!-- CSS Reset -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css" />
+
+    <!-- Milligram CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css" />
+
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        {% comment %}
+        <ul>
+          {% for page in contentful %}
+          <li>
+            <a href="{{ page.slug | url }}">{{ page.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% endcomment %}
+      </header>
+      {{ content }}
+      <footer>
+        <p>
+          &copy; {{ page.date | date: '%Y' }} {{ company }} Hohelandstr. 4 23564 Lübeck - Telefon <a href="tel:+494512093241">0451 2093241</a> - Mail
+          <a href="mailto:schadengutachten@gegner-feldmann.de">schadengutachten@gegner-feldmann.de</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
