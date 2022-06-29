@@ -1,5 +1,6 @@
 ---
-company: Gegner + Feldmann - Schadengutachten GbR
+company_upper: Gegner + Feldmann
+company_lower: Schadengutachten GbR
 description: Gutachter Gebäudeschäden für verschiedene Versicherungsgesellschaften in Schleswig Holstein, Mecklenburg-Vorpommern, Hamburg und Niedersachsen.
 ---
 
@@ -16,8 +17,6 @@ description: Gutachter Gebäudeschäden für verschiedene Versicherungsgesellsch
     <meta property="og:description" content="{{ description }}" />
 
     <title>{{ title }}</title>
-    <!-- Google Fonts -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic" />
 
     <!-- CSS Reset -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css" />
@@ -25,28 +24,26 @@ description: Gutachter Gebäudeschäden für verschiedene Versicherungsgesellsch
     <!-- Milligram CSS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css" />
 
-    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="assets/index.css" />
   </head>
   <body>
-    <div class="container">
-      <header>
-        {% comment %}
-        <ul>
-          {% for page in contentful %}
-          <li>
-            <a href="{{ page.slug | url }}">{{ page.title }}</a>
-          </li>
-          {% endfor %}
-        </ul>
-        {% endcomment %}
-      </header>
+    <header>
+      <span>
+        <h1>{{ company_upper | upper }}</h1>
+        <h2>{{ company_lower | upper }}</h2>
+      </span>
+    </header>
+    <div class="content container">
       {{ content }}
-      <footer>
-        <p>
-          &copy; {{ page.date | date: '%Y' }} {{ company }} Hohelandstr. 4 23564 Lübeck - Telefon <a href="tel:+494512093241">0451 2093241</a> - Mail
-          <a href="mailto:schadengutachten@gegner-feldmann.de">schadengutachten@gegner-feldmann.de</a>
-        </p>
-      </footer>
     </div>
+    <footer>
+      <p>
+        <span>
+          <span class="no-wrap">Hohelandstr. 4 23564 Lübeck</span> | <span class="no-wrap">Telefon <a href="tel:+494512093241">0451 2093241</a></span> |
+          <span class="no-wrap">Mail <a href="mailto:schadengutachten@gegner-feldmann.de">schadengutachten@gegner-feldmann.de</a></span>
+        </span>
+        <span>&copy; {{ page.date | date: '%Y' }} {{ company_upper }} - {{ company_lower }}</span>
+      </p>
+    </footer>
   </body>
 </html>

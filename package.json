@@ -3,7 +3,8 @@
   "description": "",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "npx @11ty/eleventy --input src"
+    "build": "npx @11ty/eleventy --input src",
+    "start": "npx @11ty/eleventy --serve --input src"
   },
   "keywords": [],
   "author": "",

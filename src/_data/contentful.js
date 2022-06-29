@@ -25,7 +25,6 @@ module.exports = async function () {
         page.fields.rendered = documentToHtmlString(page.fields.content, options);
         return page.fields;
       });
-    console.log(pages)
     return pages
   } catch (error) {
     console.log(error);
