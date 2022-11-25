@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "http://gegner-feldmann.de/"
+  to = "https://gegner-feldmann.de/"
+  status = 301
+  force = true
