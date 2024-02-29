@@ -3,9 +3,9 @@
 ## Tech Stack
 HINTERLAND-software/web.gegner-feldmann is built on the following main stack:
 
-- [Contentful](https://www.contentful.com/) – Cloud Content Management System
 - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) – Languages
 - [Liquid](https://shopify.github.io/liquid) – Templating Languages & Extensions
+- [Contentful](https://www.contentful.com/) – Cloud Content Management System
 - [Netlify](https://www.netlify.com/) – Static Web Hosting
 
 Full tech stack [here](/techstack.md)
@@ -16,9 +16,9 @@ Full tech stack [here](/techstack.md)
 ## Tech Stack
 HINTERLAND-software/web.gegner-feldmann is built on the following main stack:
 
-- <img width='25' height='25' src='https://img.stackshare.io/service/672/default_622e25ec0417ac85db5b66ca399528b101ba284f.png' alt='Contentful'/> [Contentful](https://www.contentful.com/) – Cloud Content Management System
 - <img width='25' height='25' src='https://img.stackshare.io/service/1209/javascript.jpeg' alt='JavaScript'/> [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) – Languages
 - <img width='25' height='25' src='https://img.stackshare.io/service/1746/no-img-open-source.png' alt='Liquid'/> [Liquid](https://shopify.github.io/liquid) – Templating Languages & Extensions
+- <img width='25' height='25' src='https://img.stackshare.io/service/672/default_622e25ec0417ac85db5b66ca399528b101ba284f.png' alt='Contentful'/> [Contentful](https://www.contentful.com/) – Cloud Content Management System
 - <img width='25' height='25' src='https://img.stackshare.io/service/2748/default_5dfbb146cf22182bca88c7d07f2515a5888fc12a.jpg' alt='Netlify'/> [Netlify](https://www.netlify.com/) – Static Web Hosting
 
 Full tech stack [here](/techstack.md)
@@ -30,7 +30,7 @@ Full tech stack [here](/techstack.md)
 # Tech Stack File
 ![](https://img.stackshare.io/repo.svg "repo") [HINTERLAND-software/web.gegner-feldmann](https://github.com/HINTERLAND-software/web.gegner-feldmann)![](https://img.stackshare.io/public_badge.svg "public")
 <br/><br/>
-|6<br/>Tools used|01/05/24 <br/>Report generated|
+|6<br/>Tools used|02/29/24 <br/>Report generated|
 |------|------|
 </div>
 
