@@ -2,7 +2,7 @@ repo_name: HINTERLAND-software/web.gegner-feldmann
 report_id: a94485edab8637dab85a385e2ec1b8e4
 version: 0.1
 repo_type: Public
-timestamp: '2024-01-05T08:12:59+00:00'
+timestamp: '2024-02-29T19:21:25+00:00'
 requested_by: jroehl
 provider: github
 branch: main
@@ -51,7 +51,7 @@ tools:
   detection_source_url: https://github.com/HINTERLAND-software/web.gegner-feldmann
   detection_source: Repo Metadata
 - name: Contentful
-  description: 'Contentful is a cloud-based API-first content platform '
+  description: Contentful is a cloud-based API-first content platform
   website_url: https://www.contentful.com/
   open_source: false
   hosted_saas: true
