@@ -1,0 +1,19 @@
+# This repo has never had a Dependabot config and no scheduled pull requests, and
+# this file is not the place to start them: open-pull-requests-limit: 0 keeps
+# version updates off. It exists so that the security updates which already run
+# here — those need no config — arrive as one grouped pull request per advisory
+# wave instead of one per package. GitHub bills a whole minute per job, and that
+# is where this repo's September Actions bill came from. The limit does not apply
+# to security updates.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
