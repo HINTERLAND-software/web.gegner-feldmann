@@ -9,11 +9,11 @@
   "keywords": [],
   "author": "",
   "devDependencies": {
-    "@11ty/eleventy": "^1.0.1"
+    "@11ty/eleventy": "^3.1.6"
   },
   "dependencies": {
     "@contentful/rich-text-html-renderer": "^15.13.1",
     "@contentful/rich-text-types": "^15.12.1",
-    "contentful": "^9.1.32"
+    "contentful": "^9.3.7"
   }
 }
