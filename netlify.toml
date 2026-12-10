@@ -1,5 +1,15 @@
+# Plain static site: Netlify serves site/ as is, nothing is built or installed.
+[build]
+  publish = "site"
+  command = "echo 'static site, no build'"
+
 [[redirects]]
-  from = "http://gegner-feldmann.de/"
-  to = "https://gegner-feldmann.de/"
+  from = "http://gegner-feldmann.de/*"
+  to = "https://gegner-feldmann.de/:splat"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/index/"
+  to = "/"
+  status = 301
